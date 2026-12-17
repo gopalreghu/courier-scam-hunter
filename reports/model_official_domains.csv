@@ -1,0 +1,89 @@
+registered_domain,brand,label,suffix,brand_label,how_label,score
+postescanada.ca,Canada Post,postescanada,ca,Canada Post,word,0.02754605754913333
+canadapost.ca,Canada Post,canadapost,ca,Canada Post,word,0.02287306763249891
+canadapost-postescanada.ca,Canada Post,canadapost-postescanada,ca,Canada Post,word,0.509960962500562
+purolator.com,Purolator,purolator,com,Purolator,word,0.03525884169199955
+purolator.ca,Purolator,purolator,ca,Purolator,word,0.009999744683383233
+dragonflyshipping.com,Intelcom,dragonflyshipping,com,Intelcom,word,0.21515094068691284
+intelcom.ca,Intelcom,intelcom,ca,Intelcom,word,0.015022030645786054
+dragonflyshipping.ca,Intelcom,dragonflyshipping,ca,Intelcom,word,0.07042666687623642
+ups-scs.com,UPS,ups-scs,com,UPS,word,0.34371165347760113
+theupsstore.com,UPS,theupsstore,com,UPS,word,0.12778750766818914
+upsstore.com,UPS,upsstore,com,UPS,word,0.10212558086456407
+ups.com,UPS,ups,com,UPS,word,0.010298413037261867
+fedex.com,FedEx,fedex,com,FedEx,word,0.024912992198080148
+fedex.ca,FedEx,fedex,ca,FedEx,word,0.007011695164128137
+dhl.es,DHL,dhl,es,DHL,word,0.0039491186191902864
+dhl.pl,DHL,dhl,pl,DHL,word,0.0039491186191902864
+dhl.be,DHL,dhl,be,DHL,word,0.0039491186191902864
+dhl.fr,DHL,dhl,fr,DHL,word,0.0039491186191902864
+dhl.ch,DHL,dhl,ch,DHL,word,0.0039491186191902864
+dhl.co.uk,DHL,dhl,co.uk,DHL,word,0.0034893998588475727
+dhl.nl,DHL,dhl,nl,DHL,word,0.0039491186191902864
+dhl.it,DHL,dhl,it,DHL,word,0.0039491186191902864
+dhl.com.au,DHL,dhl,com.au,DHL,word,0.0014245074382113125
+dhl.ca,DHL,dhl,ca,DHL,word,0.0039491186191902864
+dhl.de,DHL,dhl,de,DHL,word,0.008048673600449181
+dhlparcel.co.uk,DHL,dhlparcel,co.uk,DHL,glued,0.17845456632870485
+dhlparcel.nl,DHL,dhlparcel,nl,DHL,glued,0.1973992428444753
+dhl.com,DHL,dhl,com,DHL,word,0.014142828775550875
+dhl.at,DHL,dhl,at,DHL,word,0.0039491186191902864
+uspis.gov,USPS,uspis,gov,USPS,word,0.11811370818951883
+usps.gov,USPS,usps,gov,USPS,word,0.059339805003056134
+usps.com,USPS,usps,com,USPS,word,0.04532389623492624
+royalmail.com,Royal Mail,royalmail,com,Royal Mail,word,0.05159384059190093
+parcelforce.com,Royal Mail,parcelforce,com,Royal Mail,word,0.18527453331807978
+royalmail.co.uk,Royal Mail,royalmail,co.uk,Royal Mail,word,0.01310452197709102
+royalmailgroup.com,Royal Mail,royalmailgroup,com,Royal Mail,glued,0.40630619540929347
+myhermes.co.uk,Evri,myhermes,co.uk,Evri,word,0.013101036035228338
+evri.com,Evri,evri,com,Evri,word,0.036807397703777264
+hermesworld.com,Evri,hermesworld,com,Evri,word,0.23039608484321455
+startrack.com.au,Australia Post,startrack,com.au,Australia Post,word,0.4156603679403883
+auspost.com.au,Australia Post,auspost,com.au,Australia Post,word,0.006946017720906808
+postnl.be,PostNL,postnl,be,PostNL,word,0.038164688780572935
+postnl.nl,PostNL,postnl,nl,PostNL,word,0.038164688780572935
+postnl.com,PostNL,postnl,com,PostNL,word,0.12554567783173348
+laposte.fr,La Poste / Colissimo,laposte,fr,La Poste / Colissimo,word,0.020432455480850556
+laposte.net,La Poste / Colissimo,laposte,net,La Poste / Colissimo,word,0.06150079116080661
+colissimo.fr,La Poste / Colissimo,colissimo,fr,La Poste / Colissimo,word,0.0030590386144085913
+chronopost.fr,La Poste / Colissimo,chronopost,fr,La Poste / Colissimo,word,0.03637566227320488
+correos.es,Correos,correos,es,Correos,word,0.012169745513511434
+correos.com,Correos,correos,com,Correos,word,0.042673934479506195
+correios.com.br,Correios (Brazil),correios,com.br,Correios (Brazil),word,0.004967737840814565
+posteitaliane.it,Poste Italiane,posteitaliane,it,Poste Italiane,word,0.02787569586615776
+poste.it,Poste Italiane,poste,it,Poste Italiane,word,0.04185835572051501
+deutschepost.de,Deutsche Post,deutschepost,de,Deutsche Post,word,0.10672117080348048
+dpd.pl,DPD,dpd,pl,DPD,word,0.0033526441186300187
+dpd.com,DPD,dpd,com,DPD,word,0.012025285484924238
+dpd.ie,DPD,dpd,ie,DPD,word,0.0033526441186300187
+dpd.de,DPD,dpd,de,DPD,word,0.006837253093261103
+dpd.nl,DPD,dpd,nl,DPD,word,0.0033526441186300187
+dpd.fr,DPD,dpd,fr,DPD,word,0.0033526441186300187
+dpd.co.uk,DPD,dpd,co.uk,DPD,word,0.0029621547408270423
+dpdlocal.co.uk,DPD,dpdlocal,co.uk,DPD,glued,0.0491944300062801
+dpd.be,DPD,dpd,be,DPD,word,0.0033526441186300187
+gls-italy.com,GLS,gls-italy,com,GLS,word,0.2604655281947355
+gls-spain.es,GLS,gls-spain,es,GLS,word,0.1774053116666755
+gls-pakete.de,GLS,gls-pakete,de,GLS,word,0.9208346109658504
+gls-group.com,GLS,gls-group,com,GLS,word,0.4383098071326493
+gls-group.eu,GLS,gls-group,eu,GLS,word,0.1774053116666755
+inpost.it,InPost,inpost,it,InPost,word,0.018268637766030084
+inpost.co.uk,InPost,inpost,co.uk,InPost,word,0.016169036738642777
+inpost.eu,InPost,inpost,eu,InPost,word,0.018268637766030084
+inpost.es,InPost,inpost,es,InPost,word,0.018268637766030084
+inpost.pl,InPost,inpost,pl,InPost,word,0.018268637766030084
+anpost.ie,An Post,anpost,ie,An Post,word,0.018268637766030084
+anpost.com,An Post,anpost,com,An Post,word,0.06308380415403127
+nzpost.co.nz,NZ Post,nzpost,co.nz,NZ Post,word,0.009500233753492645
+post.ch,Swiss Post,post,ch,Swiss Post,word,0.03619460612393048
+swisspost.ch,Swiss Post,swisspost,ch,Swiss Post,word,0.027263191947351717
+postnord.dk,PostNord,postnord,dk,PostNord,word,0.029597971069395428
+postnord.se,PostNord,postnord,se,PostNord,word,0.029597971069395428
+postnord.fi,PostNord,postnord,fi,PostNord,word,0.029597971069395428
+postnord.com,PostNord,postnord,com,PostNord,word,0.09939163829458217
+postnord.no,PostNord,postnord,no,PostNord,word,0.029597971069395428
+bpost.be,bpost,bpost,be,bpost,word,0.016031216504979687
+singpost.com,Singapore Post,singpost,com,Singapore Post,word,0.09939163829458217
+japanpost.jp,Japan Post,japanpost,jp,Japan Post,word,0.021098547109770355
+aramex.com,Aramex,aramex,com,Aramex,word,0.02859687835854837
+yodel.co.uk,Yodel,yodel,co.uk,Yodel,word,0.0068355560492891435

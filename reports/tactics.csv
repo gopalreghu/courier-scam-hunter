@@ -1,0 +1,5 @@
+tactic,hosts,domains,share_of_hosts,description
+fake_prefix,1728,1721,0.3873570948217888,Real address used as a disguise (usps.com-redelivery.top)
+subdomain,1340,1175,0.30038108047522977,Courier name in the front part of someone else's domain (dhl.random-site.com)
+lookalike,1173,1040,0.2629455279085407,Look-alike domain (canadapost-redelivery.top)
+free_hosting,220,205,0.04931629679444071,Free website-builder or hosting site (canadapost-track.pages.dev)
